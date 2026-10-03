@@ -25,3 +25,15 @@ body{
 .item img{
     display: block;
 }
+.relative{
+    position: relative;
+    top: 150px;
+}
+.absolute{
+    position: absolute;
+    left: 0;
+}
+.fixed{
+    position: fixed;
+    right: 0;
+}
